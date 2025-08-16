@@ -1,0 +1,16 @@
+CREATE TABLE `usuarios` (
+	`id` INT(11) UNSIGNED NOT NULL AUTO_INCREMENT,
+	`email` VARBINARY(200) NULL DEFAULT NULL,
+	`passwrd` VARCHAR(200) NULL DEFAULT NULL COLLATE 'utf8mb4_general_ci',
+	`profile` VARCHAR(20) NULL DEFAULT NULL COLLATE 'utf8mb4_general_ci',
+	`purl` VARCHAR(20) NULL DEFAULT NULL COLLATE 'utf8mb4_general_ci',
+	`code` VARCHAR(6) NULL DEFAULT NULL COLLATE 'utf8mb4_general_ci',
+	`last_login` DATETIME NULL DEFAULT NULL,
+	`u_created_at` DATETIME NULL DEFAULT NULL,
+	`u_updated_at` DATETIME NULL DEFAULT NULL,
+	`u_deleted_at` DATETIME NULL DEFAULT NULL,
+	PRIMARY KEY (`id`) USING BTREE
+)
+COLLATE='utf8mb4_general_ci'
+ENGINE=InnoDB
+;

@@ -1,0 +1,1415 @@
+/* my custom css */
+* {
+    font-family: 'Titillium Web', sans-serif;
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    min-height: 100%;
+    background-color: white;
+}
+
+/* LOGIN */
+
+#flex1 {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+    margin: 20px 0;
+}
+
+#login {
+    padding: 60px 70px;
+    margin: 70px auto;
+}
+
+#login-corpo {
+    width: 390px;
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 50px 80px;
+    margin: 70px auto;
+    background-color: #d0d0f8;
+    border-radius: 5px;
+    box-sizing:content-box;
+    gap: 3px;
+}
+
+#login-appname {
+    display: flex;
+    gap: 15px;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+input {
+    display: block;
+    width: 350px;
+    height: 35px;
+    margin: 10px 0;
+    font-size: 1.1em;
+    border-radius: 7px;
+    border: none;
+    padding-left: 10px;
+    border: 1px solid gray;
+}
+
+.btn-login {
+    background-color: #888;
+    color: white;
+    width: 190px;
+    height: 50px;
+    font-size: 1em;
+    border: 1px solid black;
+    border-radius: 5px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+    gap: 10px;
+}
+
+#btn-criar-usuario {
+    background-color: black;
+    color: white;
+    text-decoration: none;
+    width: 190px;
+    height: 50px;
+    margin: 20px 0 10px 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 5px;
+    font-size: 1.1em;
+}
+
+#dados2 {
+    margin-top: 10px;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+}
+
+#dados2>a {
+    text-decoration: none;
+    background-color: #888;
+    color: white;
+    width: 190px;
+    height: 50px;
+    border: 1px solid black;
+    border-radius: 5px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 7px;
+}
+
+/* Criar Usuario */
+
+#body2 {
+    background-color: #eee;
+    width: 100%;
+    height: 100%;
+    padding: 30px 0;
+}
+
+#criarUsuario {
+    width: 900px;
+    margin: auto;
+    text-align: center;
+    background-color: white;
+    border-radius: 5px;
+    margin-top: 50px;
+    margin-bottom: 50px;
+    padding: 50px 110px;
+}
+
+.dados-form3 {
+    width: 100%;
+    text-align: left;
+    font-size: 1.3em;
+}
+
+.dados-form3 > div {
+    font-size: 1.3em;
+}
+
+.dados-form3 > select {
+    font-size: 1.1em;
+}
+
+.dados-form3 > select {
+    width: 100%;
+}
+
+.dados-form3 > label {
+    display: block;
+}
+
+.dados-form3>input {
+    width: 100%;
+    display: block;
+}
+
+input[type="radio"] {
+    width: unset;
+}
+
+.form-check {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.form-check > label {
+    font-size: 1em;
+}
+
+#radios {
+    margin-top: -5px;
+    display: flex;
+    gap: 30px;
+}
+
+.dados-form4 {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    gap: 10px;
+    margin-top: 30px;
+}
+
+.dados-form4 > a {
+    text-decoration: none;
+    color: white;
+}
+
+.select-usuario {
+    width: 300px;
+    height: 40px;
+    border-radius: 5px;
+    font-size: 1em;
+}
+
+/* navbar */
+
+.container-nav {
+    width: 1340px;
+    margin: -5px auto 0 auto;
+    display: flex;
+}
+
+.app-name {
+    margin-top: 40px;
+    width: 400px;
+    display: flex;
+    justify-content: center;
+    font-size: 1.5em;
+}
+
+.app-name>a {
+    text-decoration: none;
+    color: black;
+}
+
+#nav-form {
+    display: flex;
+    justify-content: center;
+    margin-left: 20px;
+    padding: 20px;
+}
+
+#nav-busca {
+    display: flex;
+    justify-content: center;
+    background-color: white;
+    border-radius: 5px;
+    width: 500px;
+    height: 60px;
+    margin-top: 10px;
+    padding: 0px 10px;
+    border: 2px solid gray;
+}
+
+#input-busca {
+    width: 400px;
+    border: none;
+    padding-left: 20px;
+    font-size: 1.3em;
+}
+
+#input-busca:focus {
+    outline: none;
+}
+
+#vertical-row {
+    width: 2px;
+    background-color: black;
+    height: 46px;
+    margin: 5px 0px;
+    margin-right: 5px;
+}
+
+#select-busca {
+    border-radius: 10px;
+    margin-left: 10px;
+    border: none;
+    cursor: pointer;
+    font-size: 1.1em;
+}
+
+#login-nav {
+    width: 580px;
+    display: flex;
+    justify-content: center;
+    align-items: flex-end;
+    padding-bottom: 10px;
+}
+
+.btn-nav {
+    border: 1px solid black;
+    border-radius: 10px;
+    padding: 15px 40px;
+    display: inline-block;
+    cursor: pointer;
+    background-color: white;
+    color: black;
+    margin-left: 13px;
+    font-size: 1em;
+}
+
+#dropdown-menu {
+    width: 200px;
+    text-align: center;
+    border: 1px solid black;
+    background-color: white;
+    position: absolute;
+    top: 100px;
+    right: 225px;
+    z-index: 1;
+    display: none;
+}
+
+.show {
+    display: block !important;
+}
+
+#dropdown-menu>div {
+    text-decoration: none;
+    color: black;
+    padding: 10px 0;
+}
+
+#dropdown-menu>div>a {
+    text-decoration: none;
+    color: black;
+    width: 100%;
+    height: 100%;
+}
+
+#itens {
+    display: flex;
+    width: 700px;
+    gap: 50px;
+    align-items: center;
+}
+
+.cont-nav {
+    width: 300px;
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+
+.nav-item {
+    cursor: pointer;
+}
+
+.nav-item>a {
+    text-decoration: none;
+    color: black;
+    width: 100%;
+    height: 100%;
+}
+
+#container2 {
+    margin-bottom: 5px;
+    font-size: 1.1em;
+}
+
+#select1 {
+    width: 220px;
+    border: 1px solid black;
+    border-radius: 3px;
+    padding: 2px 10px;
+    font-size: 1em;
+    text-align: center;
+    cursor: pointer;
+}
+
+option {
+    cursor: pointer;
+}
+
+#btn-submit-navbar {
+    padding-right: 10px;
+    background-color: white;
+    border: none;
+    cursor: pointer;
+    color: black;
+    margin-left: 20px;
+    font-size: 1.5em;
+}
+
+/* exibir_resultados_categoria */
+
+#div-pai {
+    margin-top: 45px;
+    display: flex;
+    flex-direction: row;
+    width: 100%;
+}
+
+.canto {
+    width: 300px;
+    text-align: center;
+}
+
+.div-mae {
+    width: 930px;
+    margin: auto;
+    font-size: 1.3em;
+}
+
+.p-borda {
+    border: 1px solid gray;
+    border-radius: 5px 5px 0 0;
+    padding: 10px;
+    border-bottom: none;
+    display: inline-block;
+}
+
+.caixa-estados {
+    border: 1px solid gray;
+    width: 100%;
+    height: 250px;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 10px;
+    font-size: 1em;
+}
+
+.nomes-estados {
+    display: flex;
+    flex-direction: column;
+}
+
+.nomes-estados>p>a {
+    text-decoration: none;
+    color: #861cc8;
+    font-weight: bold;
+}
+
+.nomes-estados>p>a>span {
+    font-weight:normal;
+    color: black;
+    font-size: 0.9em;
+}
+
+/* exibir_resultados_categoria ELSE IF */
+
+.linha1 {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 3px;
+}
+
+.caixa-cidades {
+    border: 1px solid gray;
+    width: 100%;
+    height: 210px;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px;
+}
+
+#coluna2 {
+    display: flex;
+    flex-direction: row;
+    justify-content: flex-start;
+    gap: 40px;
+    width: 100%;
+}
+
+.caixa-cidades2 {
+    display: flex;
+    flex-direction: column;
+}
+
+.caixa-cidades2 > a > p > span {
+    font-weight: normal;
+    color: black;
+    font-size: 0.9em;
+}
+
+.coluna1-2 {
+    color: #861cc8;
+    font-weight: bold;
+    cursor: pointer;
+    
+}
+
+.coluna1>a {
+    white-space: nowrap;
+}
+
+.coluna1>a, .caixa-cidades2>a {
+    text-decoration: none;
+}
+
+.linha3 {
+    display: flex;
+    margin-top: -25px;
+}
+
+#cidades-flex {
+    display: flex;
+    flex-direction: column;
+    height: 100px;
+    background-color: red;
+}
+
+.p-borda>a {
+    text-decoration: none;
+    color: #861cc8;
+    font-weight: bold;
+    width: 100%;
+    height: 100%;
+}
+
+#mtop {
+    margin-top: 20px;
+    font-size: 1.2em;
+    text-align: center;
+}
+/* Exibir resultados categoria PARTE 3*/
+
+#linha2 {
+    margin-left: 20px;
+    margin-top: 20px;
+}
+
+#flex {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+#select2 {
+    padding: 5px;
+    border-radius: 5px;
+    font-size: 1em;
+    cursor: pointer;
+}
+
+.linha3 {
+    font-size: 1.5em;
+}
+
+.linha3-2 {
+    font-weight: bold;
+    color: #333;
+    white-space:nowrap;
+}
+
+.linha4 {
+    font-size: 1em;
+}
+
+.linha3,
+.linha4 {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+}
+
+.icone-margin {
+    margin-left: -40px;
+}
+
+#flex2 {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    width: 930px;
+    height: 230px;
+    border: 1px solid black;
+    border-radius: 10px;
+    margin: auto;
+    background-color: #f0f0f0;
+    margin-bottom: 20px;
+    
+    margin-top: 20px;
+    cursor: pointer;
+}
+
+.produto_show1 {
+    width: 500px;
+    height: 100%;
+    border-radius: 10px 0 0 10px;
+    background-color: rgba(0, 0, 0, 0.858);
+}
+
+.imagem_exibir {
+    width: 100%;
+    height: 100%;
+    border-radius: 10px 0 0 10px;
+    object-fit: contain;
+}
+
+.produto_show2 {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    width: 100%;
+    height: 100%;
+    padding: 40px;
+}
+
+.center {
+    text-align: center;
+}
+
+/* CONTATO */
+
+#flex3 {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    font-weight: bold;
+    margin-top: 50px;
+    font-size: 1.4em;
+}
+
+/* PÁGINA PRODUTO */
+
+.a_resultado {
+    text-decoration: none;
+    color: black;
+    width: 100%;
+    height: 100%;
+}
+
+.div-mae2 {
+    width: 1000px;
+    margin: auto;
+    margin-bottom: 20px;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: flex-start;
+}
+
+#div-mae3 {
+    width: 600px;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 40px;
+}
+
+#div_mae4 {
+    width: 400px;
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+}
+
+#div_mae5 {
+    width: 400px;
+    display: flex;
+    flex-direction: column;
+    gap: 70px;
+}
+
+#produto-nome {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 400px;
+    gap: 10px;
+    margin-top: -10px;
+}
+
+#nome_produt{
+    font-size: 2.3em;
+    text-align: center;
+    line-height: 1.5;
+}
+
+#produto-preco {
+    color: white;
+    background-color: rgb(94, 19, 199);
+    width: 300px;
+    height: 70px;
+    padding: 20px 0 20px 10px;
+    border-radius: 0 10px 10px 0;
+    font-size: 2em;
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+}
+
+#bico {
+    background-color: rgb(94, 19, 199);
+    color: rgb(94, 19, 199);
+    font-size: 2em;
+    border-top: 35px solid white;
+    border-bottom: 35px solid white;
+    border-right: 30px solid rgb(94, 19, 199);
+    margin-left: -10px;
+}
+
+#flex4 {
+    display: flex;
+    flex-direction: row;
+    width: 400px;
+}
+
+.div-produto {
+    background-color: rgba(0, 0, 0, 0.858);
+    width: 420px;
+    height: 280px;
+}
+
+.imagem-produto {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+#dados-vendedor {
+    width: 400px;
+    font-size: 2em;
+    font-weight: bold;
+    text-align: center;
+    display: flex;
+    justify-content: center;
+}
+
+#produto-preco2 {
+    font-size: 3.5em;
+    font-weight: bold;
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+
+.div-produto2 {
+    border: 1px solid black;
+    border-radius: 10px;
+    width: 320px;
+    height: 270px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    font-size: 1.1em;
+}
+
+.horizontal-row {
+    width: 250px;
+    height: 1px;
+    background-color: grey;
+    margin-bottom: 30px;
+}
+
+#chat-rosa {
+    width: 200px;
+    height: 40px;
+    background-color: rgba(255, 192, 203, 0.781);
+    color: rgb(196, 129, 5);
+    border-radius: 50px;
+    display: flex;
+    font-size: 1.2em;
+    font-weight: bold;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 10px;
+    cursor: pointer;
+}
+
+#dropdown2 {
+    width: 200px;
+    height: 40px;
+    font-weight: bold;
+    display: none;
+    text-align: center;
+    justify-content: center;
+    align-items: center;
+    font-size: 1.5em;
+    border-radius: 5px;
+}
+
+.show2 {
+    display: flex !important;
+}
+
+.comp1 {
+    align-items: flex-start !important;
+}
+
+.complemento {
+    font-size: 1.3em;
+    margin-top: -20px;
+    width: 520px;
+}
+
+.nome {
+    font-size: 2em;
+    font-weight: bold;
+    margin-top: 30px;
+    margin-bottom: 20px;
+}
+
+/* Carrinho */
+
+.p-carrinho {
+    margin-top: 20px;
+    display: flex;
+    white-space:nowrap;
+    gap: 15px;
+}
+
+.p-carrinho>a {
+    text-decoration: none;
+    color: black;
+    width: 100%;
+    height: 100%;
+}
+
+#flex5 {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 40px;
+}
+
+.flex6 {
+    display: flex;
+    flex-direction: row;
+    justify-content: flex-start;
+    align-items: center;
+    width: 450px;
+    height: 160px;
+    border: 1px solid black;
+    border-radius: 10px;
+    background-color: #f0f0f0;
+}
+
+.div-imagem2 {
+    width: 45%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.858);
+    border-radius: 10px 0 0 10px;
+}
+
+.imagem-produto2 {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+.detalhes_carrinho {
+    width: 55%;
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 0 10px 10px 0;
+    font-size: 1.1em;
+}
+
+.detalhes_div2 {
+    width: 80%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.detalhes_div2 > * {
+    width: 100%;
+    text-align: left;
+}
+
+.p-center {
+    margin: auto;
+    text-align: center;
+    font-size: 1.4em;
+}
+
+#flex7 {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+    width: 580px;
+    height: 250px;
+    border-radius: 10px;
+}
+
+#flex8 {
+    display: flex;
+    flex-direction: row;
+    width: 100%;
+    height: 100%;
+    border-radius: 10px;
+    border: 1px solid black;
+    background-color: #f0f0f0;
+    font-size: 1.2em;
+}
+
+.div-imagem {
+    width: 230px;
+    height: 100%;
+    border-radius: 10px 0 0 10px;
+    background-color: rgba(0, 0, 0, 0.858);
+}
+
+.detalhes_carrinho2 {
+    width: 350px;
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 0 10px 10px 0;
+}
+
+.detalhes_div {
+    width: 80%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.detalhes_div > * {
+    width: 100%;
+    text-align: left;
+    
+}
+
+.btn-a {
+    text-decoration: none;
+    color: white;
+    font-size: 1.4em;
+    width: 100px;
+    height: 45px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#btn-green {
+    background-color: green;
+}
+
+#btn-red {
+    background-color: red;
+}
+
+.btns {
+    display: flex;
+    flex-direction: row;
+    gap: 20px;
+
+}
+
+.btn_preco_total {
+    width: 200px;
+    height: 100px;
+    background-color: rgb(18, 80, 142);
+    color: white;
+    cursor: pointer;
+    font-size: 1.5em;
+    text-decoration: none;
+    text-align: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    
+    
+}
+
+a > button {
+    color: inherit;
+    background-color: inherit;
+    border: none;
+    font-size: inherit;
+    font-weight: inherit;
+    cursor: inherit;
+}
+
+#flex9 {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-evenly;
+    align-items: flex-start;
+    margin: 70px 0;
+}
+
+
+
+.flex10 {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.btn-a3 {
+    width: 90px;
+    height: 40px;
+    text-decoration: none;
+    color: white;
+    display: block;
+    margin: auto;
+    font-weight: bold;
+    font-size: 1em;
+    cursor: pointer;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.btn-blue {
+    background-color: blue;
+}
+
+.btn-red2 {
+    background-color: red;
+}
+
+.flex11 {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    gap: 10px;
+}
+
+#flex12 {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 40px;
+}
+
+.btn-a4 {
+    margin-top: 40px;
+    margin: auto;
+    text-align: center;
+    text-decoration: none;
+    color: black;
+    width: 250px;
+    height: 70px;
+    margin-top: 50px;
+    font-size: 1.1em;
+    cursor: pointer;
+}
+
+.p-err-message {
+    text-align: center;
+    margin: auto;
+    margin-top: 40px;
+    font-weight: bold;
+}
+
+/* Deseja Pagar */
+#caixa {
+    width: 500px;
+    height: 300px;
+    background-color: #f2f2f2;
+    margin: 60px auto;
+    border: 3px solid black;
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 30px;
+
+}
+
+.btn-a5 {
+    text-decoration: none;
+    color: white;
+    width: 150px;
+    height: 50px;
+    cursor: pointer;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.btn-green2 {
+    background-color: green;
+}
+
+#flex13 {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 20px;
+}
+
+.h1 {
+    text-align: center;
+}
+
+#span-blue {
+    color: darkblue;
+    font-size: 2em;
+}
+
+/* Histórico */
+
+#flex14 {
+    display: flex;
+    flex-direction: column;
+    gap: 50px;
+    align-items: center;
+    justify-content: flex-start;
+    margin: 50px 0;
+}
+
+.container {
+    width: 1100px;
+    height: 270px;
+    margin: auto;
+    background-color: #f2f2f2;
+    border: 1px solid black;
+    display: flex;
+    flex-direction: row;
+    justify-content: flex-start;
+    gap: 50px;
+}
+
+.div-produto4 {
+    background-color: rgba(0, 0, 0, 0.858);
+    width: 420px;
+    height: 100%;
+}
+
+.img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+.div-produto3 {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+    font-size: 1.25em;
+    height: 100%;
+    gap: 4px;
+}
+
+.div-produto3 > h1 {
+    white-space: nowrap;
+}
+
+/* Página de Anuncios */
+#div-anuncio {
+    background-color: white;
+    border: 1px solid black;
+    border-radius: 10px;
+    width: 1200px;
+    padding: 50px 100px;
+    margin: 50px auto;
+}
+
+#div-anuncio > form > h1 {
+    text-align: center;
+}
+
+#div-anuncio > form > hr {
+    text-align: center;
+    margin: 20px 0;
+}
+
+label {
+    font-size: 1.3em;
+}
+
+.dados-form5 {
+    width: 100%;
+    text-align: left;
+    margin-top: 20px;
+    font-size: 1.3em;
+}
+
+.dados-form5 > label {
+    display: block;
+}
+
+.dados-form5 > input {
+    width: 50%;
+    display: block;
+}
+
+.dados-form5 > textarea {
+    font-size: 1.2em;
+}
+
+#flex16 {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+}
+
+.btn-alterar {
+    width: 120px;
+    height: 50px;
+    border-radius: 5px;
+    text-decoration: none;
+    background-color: #ccc;
+    color: black;
+    border: 1px solid black;
+    cursor: pointer;
+    font-size: 1.2em;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 5px;
+}
+
+#flex17 {
+    background-color: white;
+    width: 620px;
+    height: 600px;
+    padding: 50px 90px;
+    margin: 50px auto;
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+}
+
+#flex17 > h1 {
+    margin-bottom: 20px;
+}
+
+#body3 {
+    background-color: #eee;
+    width: 100%;
+    height: 100vh;
+    padding: 10px;
+}
+
+.red {
+    color: red;
+    margin-top: 15px;
+}
+
+#flex19 {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 30px;
+    margin: 150px auto;
+    width: 600px;
+    height: 400px;
+    background-color: #f2f2f2;
+    border: 1px solid black;
+    border-radius: 10px;
+    font-size: 1.3em;
+}
+
+#flex20 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+}
+
+#green {
+    color: green;
+}
+
+#flex21 {
+    background-color: #f2f2f2;
+    width: 580px;
+    height: 550px;
+    margin: 50px auto;
+    border: 1px solid black;
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 35px;
+}
+
+#btn-definir-pass {
+    width: 190px;
+    height: 50px;
+    background-color: black;
+    color: white;
+    margin: 20px auto 0 auto;
+    cursor: pointer;
+    font-size: 1em;
+}
+
+#form1 {
+    width: 50%;
+    height: 50%;
+}
+
+.text-center {
+    text-align: center;
+}
+
+#flex22 {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    margin-top: -40px;
+}
+
+#flex23 {
+    background-color: white;
+    width: 440px;
+    height: 550px;
+    padding: 0 70px;
+    box-sizing: content-box;
+    margin: 50px auto;
+    border: 1px solid black;
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 25px;
+}
+
+.btn1 {
+    background-color: #ddd;
+    color: black;
+    text-decoration: none;
+    width: 160px;
+    height: 60px;
+    font-size: 1.2em;
+    border: 2px solid black;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 7px;
+}
+
+.dados-form6 {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    gap: 10px;
+    margin-top: 30px;
+}
+
+#font1 {
+    font-size: 1.2em;
+    text-align: center;
+}
+
+.btn2 {
+    background-color: black;
+    color: white;
+    text-decoration: none;
+    width: 140px;
+    height: 50px;
+    font-size: 1em;
+    font-weight: bold;
+    border: 2px solid black;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 7px;
+}
+
+#dados-form7 {
+    display: flex;
+    width: 100%;
+    gap: 20px;
+    align-items: center;
+}
+
+.p-form {
+    font-size: 1.6em;
+    text-align: center;
+}
+
+#flex18 {
+    width: 550px;
+    background-color: #f0f0f0;
+    padding: 50px 70px;
+    margin: 40px auto;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 30px;
+    border-radius: 7px;
+}
+
+#flex24 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+}
+
+#btn-1 {
+    padding: 10px 30px;
+    color: white;
+    background-color: black;
+    font-size: 1.2em; 
+}
+
+#dados-form {
+    margin: auto;
+}
+
+#flex25 {
+    display: flex;
+    flex-direction: column;
+    gap: 17px;
+    margin-top: 20px;
+}
